@@ -5,6 +5,8 @@ class LoginPage {
     this.passwordInput = '#password';
     this.loginButton = '#login-button';
     this.errorMessage = '[data-test="error"]';
+    this.hamburgerButton = '#react-burger-menu-btn';
+    this.logoutButton = "#logout_sidebar_link";
   }
 
   async goto() {
@@ -19,6 +21,11 @@ class LoginPage {
 
    getErrorMessage() {
     return this.page.locator(this.errorMessage);
+  }
+
+  async logout() {
+        await this.page.click(this.hamburgerButton);
+        await this.page.click(this.logoutButton);
   }
 }
 
