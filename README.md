@@ -19,6 +19,10 @@ It covers positive and negative login scenarios along with an end-to-end login a
 ```bash
 npx playwright test
 
+## Test Report
+![Playwright Test Report](test-results/playwright-test-report.png)
+All end-to-end tests passed successfully ✅
+
 Project Structure
 tests/ → test files
 pages/ → Page Object Model
