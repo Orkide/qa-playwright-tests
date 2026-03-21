@@ -6,8 +6,13 @@ export default defineConfig({
   testDir: './tests',
   timeout: 30000,
   retries: 0,
+  reporter: [
+  ['html', { open: 'never' }]
+    ],
   use: {
     headless: true,
     baseURL: 'https://www.saucedemo.com',
   },
+  
 });
+
